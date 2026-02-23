@@ -341,6 +341,11 @@ To use a custom domain:
 4. Push to the branch
 5. Create a Pull Request
 
-## 📝 License
+## � Author
+
+**Vipin**  
+GitHub: [Xingarr](https://github.com/Xingarr)
+
+## �📝 License
 
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
